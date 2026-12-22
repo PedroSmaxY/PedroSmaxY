@@ -1,6 +1,8 @@
 # Pedro Novais
 
-CS student in Brazil (wrapping up the final courses, expected mid-2027), building applied AI tools, MCP servers, automations, and full-stack web apps with Python and TypeScript. Rust on the side when I want to mess with graphics or terminal rendering.
+**Developer & CS student** in Brazil focused on **applied AI, MCP tooling, automation, and full-stack apps**.
+
+Mostly building with Python and TypeScript, and increasingly exploring Rust across side projects.
 
 [LinkedIn](https://www.linkedin.com/in/pedrohenriquenv/)
 
