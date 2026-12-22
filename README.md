@@ -1,36 +1,39 @@
-# Pedro Novais
+# Hi, I'm Pedro
 
-**Software Engineer** focused on **AI tooling, Rust systems, backend architecture, and full-stack products**.
+I'm a junior software developer based in Petrópolis, Brazil (UTC-3), finishing my Computer Science degree at Universidade Veiga de Almeida. I expect to complete my remaining coursework by mid-2027.
 
-I build practical software with strong foundations in typed APIs, developer tools, automation, and performance-oriented systems.
+Most of my recent work is around applied AI, MCP tools, automation, and full-stack web development. I'm looking for a full-time remote role, ideally with an international team hiring from Brazil/LATAM. I'm comfortable working in English.
 
-[🌐 Portfolio](https://pedro-smaxy-dev.vercel.app/) • [💼 LinkedIn](https://www.linkedin.com/in/pedrohenriquenv) • [✉️ Email](mailto:pedrohenrique.nv@icloud.com)
+[Portfolio](https://pedro-smaxy-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pedrohenriquenv/) · [Email](mailto:pedrohenrique.nv@icloud.com)
 
----
+## Projects
 
-## What I work with
+### [ABNT Copilot MCP](https://github.com/PedroSmaxY/abnt-mcp)
 
-- **AI & Developer Tools:** Model Context Protocol (MCP), FastMCP, Spec-Driven Development (SDD), AI Agents & Skills, LLM Orchestration (Claude / OpenAI)
-- **Systems & Performance:** Rust, Rayon, Terminal UI, Linux, Concurrency
-- **Backend & Data:** TypeScript, Node.js, Fastify, Ruby on Rails, Python, REST APIs & SSE, PostgreSQL, MongoDB
-- **Frontend & Product:** Next.js, React, Tailwind CSS, GSAP, Vitest
-- **Infrastructure & CI/CD:** Docker, Git & GitHub, GitHub Actions, CI/CD, Vercel
+I built this while working on my capstone because formatting an academic thesis in ABNT style was taking time away from the actual project. It's a Python/FastMCP server that gives AI assistants tools to format and audit documents, work with references, and compile the final PDF. It currently exposes 19 tools, 3 prompts, and 8 resources, and can be installed with `uvx` from PyPI.
 
----
+### [FinAI Dashboard](https://github.com/Projeto-TCC-Dash) · [Live demo](https://finai-project-dashboard.vercel.app/login)
 
-## Featured projects
+My capstone project, co-built with [Deborah Goulart](https://github.com/debhgoulart). FinAI imports OFX/CSV statements, detects duplicates, organizes accounts and budgets, tracks investments, helps with tax-related documents through OCR, and includes a Gemini-powered assistant where users bring their own API key. The thesis was approved in December 2026 with a 10/10 grade, and the project has 711 automated tests across the backend and frontend. It's deployed, but it doesn't have active users yet.
 
-| Project | What it demonstrates | Stack |
-| :--- | :--- | :--- |
-| **[Black Hole ASCII](https://github.com/PedroSmaxY/black-hole-ascii-simulation)** & **[Solar System ASCII](https://github.com/PedroSmaxY/solar-system-ascii)** | High-precision 4D Kerr-Schild relativistic black hole and 3D Keplerian orbital simulators rendered in the terminal with TrueColor raymarching and Half-Block modes. | Rust, Rayon, Terminal UI |
-| **[FinAI](https://github.com/Projeto-TCC-Dash)** ([Live](https://finai-project-dashboard.vercel.app/login)) | Full-stack AI financial platform built under Spec-Driven Development with OFX/CSV ingestion, LGPD sanitization, BYOK (AES-256-GCM), SSE streaming, 24h MongoDB TTL cache, and 434 automated tests. Co-built with [Deborah Goulart](https://github.com/debhgoulart). | Next.js, React, Fastify, TypeScript, MongoDB, SSE |
-| **[ABNT MCP](https://github.com/PedroSmaxY/abnt-mcp)** | AI tooling for academic research and document production, with normative auditing, Crossref/SciELO source lookup, citation validation, and PDF compilation through MCP. | Python, FastMCP, Typst, LaTeX |
-| **[FURIA CS2 FanBot](https://github.com/PedroSmaxY/furia-fanbot)** ([Live](https://furia-fanbot.vercel.app/)) | Full-stack coding challenge combining a Python Telegram bot, cached Fastify REST API, and responsive Next.js landing page orchestrated with Docker Compose. | Python, Fastify, Next.js, TypeScript, Docker |
+### [FURIA CS2 FanBot](https://github.com/PedroSmaxY/furia-fanbot) · [Live demo](https://furia-fanbot.vercel.app/)
 
----
+A coding-challenge project from April 2025. I split it into a Python Telegram bot, a Fastify/TypeScript API that collects and caches match data, and a Next.js landing page, with Docker Compose tying the services together locally.
 
-## Activity
+### Insurance Workflow Automation — Seguros Fleet
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/PedroSmaxY/PedroSmaxY/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
-</p>
+A small Python automation I built for an insurance team that was copying data from spreadsheets into web forms by hand. The tool reads the spreadsheet and fills the forms automatically. There's no public repository because it was built for an internal workflow.
+
+### [Solar System ASCII](https://github.com/PedroSmaxY/solar-system-ascii)
+
+A Rust side project: a real-time 3D Solar System simulator rendered in the terminal. I built it mostly out of curiosity about orbital mechanics, rendering, and performance outside the web stack.
+
+## Tools I use
+
+Python, TypeScript, React, Next.js, Node.js, Fastify, MCP/FastMCP, Gemini integration, MongoDB/Mongoose, REST APIs, SSE, pytest, Vitest, Docker, GitHub Actions, and Vercel. Rust is a secondary interest.
+
+## Experience and education
+
+I was a trainee at Salto Consultoria, a junior enterprise, from April to August 2025. I joined team calls and helped look for potential leads.
+
+I'm studying Computer Science at Universidade Veiga de Almeida (2023–2027, expected mid-2027), with a current GPA of 9.2/10.
